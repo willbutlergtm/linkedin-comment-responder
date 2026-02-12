@@ -1,0 +1,11 @@
+{
+  "replyDelayMin": 2,
+  "replyDelayMax": 5,
+  "youtubeLinkFrequency": 0.25,
+  "youtubeChannel": "https://youtube.com/@realwillbutler",
+  "checkInterval": 10,
+  "maxCommentsPerRun": 5,
+  "approvalMode": true,
+  "linkedinProfileUrl": "https://www.linkedin.com/in/willbutlergtm/",
+  "postsToMonitor": 3
+}
